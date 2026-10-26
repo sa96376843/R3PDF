@@ -1,0 +1,102 @@
+{
+  "original": {
+    "mist": "#F7FBF5",
+    "pale": "#E1F0E4",
+    "aqua": "#C7E0D1",
+    "sage": "#9DC499",
+    "moss": "#5E8F6A",
+    "olive": "#A7B688",
+    "lavender": "#DCC6EA",
+    "lilac": "#A987C9",
+    "support": "#B7C5A7",
+    "ink": "#2F4F3A",
+    "muted": "#6B7280"
+  },
+  "derived_rule": "dark(c) = 0.72*c + 0.28*ink in sRGB",
+  "methods": {
+    "LR": {
+      "line": "#6B7280",
+      "fill": "#6B7280",
+      "marker": "o",
+      "linestyle": "--"
+    },
+    "SVM-RBF": {
+      "line": "#aca5b9",
+      "fill": "#aca5b9",
+      "marker": "s",
+      "linestyle": ":"
+    },
+    "kNN": {
+      "line": "#91a488",
+      "fill": "#91a488",
+      "marker": "v",
+      "linestyle": "-."
+    },
+    "MLP": {
+      "line": "#aca5b9",
+      "fill": "#aca5b9",
+      "marker": "^",
+      "linestyle": "--"
+    },
+    "RF": {
+      "line": "#859972",
+      "fill": "#859972",
+      "marker": "P",
+      "linestyle": "-."
+    },
+    "ExtraTrees": {
+      "line": "#859972",
+      "fill": "#859972",
+      "marker": "s",
+      "linestyle": "--"
+    },
+    "HistGB": {
+      "line": "#7ea37e",
+      "fill": "#7ea37e",
+      "marker": "v",
+      "linestyle": ":"
+    },
+    "LightGBM": {
+      "line": "#5E8F6A",
+      "fill": "#5E8F6A",
+      "marker": "o",
+      "linestyle": "--"
+    },
+    "XGBoost": {
+      "line": "#9cb7a7",
+      "fill": "#9cb7a7",
+      "marker": "^",
+      "linestyle": "--"
+    },
+    "Anchor": {
+      "line": "#2F4F3A",
+      "fill": "#2F4F3A",
+      "marker": "P",
+      "linestyle": ":"
+    },
+    "LightGBM+Donor": {
+      "line": "#5E8F6A",
+      "fill": "#5E8F6A",
+      "marker": "o",
+      "linestyle": "-"
+    },
+    "ExtraTrees+Donor": {
+      "line": "#859972",
+      "fill": "#859972",
+      "marker": "s",
+      "linestyle": "-"
+    },
+    "XGBoost+Donor": {
+      "line": "#9cb7a7",
+      "fill": "#9cb7a7",
+      "marker": "^",
+      "linestyle": "-"
+    },
+    "R3PDF": {
+      "line": "#8777a1",
+      "fill": "#A987C9",
+      "marker": "D",
+      "linestyle": "-"
+    }
+  }
+}

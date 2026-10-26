@@ -1,0 +1,114 @@
+{
+  "dataset": "data/PDFMalware2022.parquet",
+  "sha256": "25db2059d59207d2040c5a999838514579ed4667b2b7fa39f2398dee484caf65",
+  "development_seeds": [
+    17,
+    31,
+    47,
+    73,
+    101,
+    113,
+    137,
+    163,
+    191,
+    211
+  ],
+  "seeds": [
+    223,
+    239,
+    269,
+    293,
+    317
+  ],
+  "records": 10023,
+  "features": 31,
+  "conserved": [
+    "JS",
+    "Javascript",
+    "AA",
+    "OpenAction",
+    "Launch",
+    "EmbeddedFile"
+  ],
+  "groups": {
+    "Metadata": [
+      "PdfSize",
+      "MetadataSize",
+      "Pages",
+      "TitleCharacters",
+      "isEncrypted",
+      "EmbeddedFiles",
+      "Images",
+      "Text",
+      "Header"
+    ],
+    "Structure": [
+      "XrefLength",
+      "Obj",
+      "Endobj",
+      "Stream",
+      "Endstream",
+      "Xref",
+      "Trailer",
+      "StartXref",
+      "PageNo",
+      "Encrypt",
+      "ObjStm",
+      "Colors",
+      "Acroform",
+      "JBIG2Decode",
+      "RichMedia",
+      "XFA"
+    ],
+    "Action": [
+      "JS",
+      "Javascript",
+      "AA",
+      "OpenAction",
+      "Launch",
+      "EmbeddedFile"
+    ]
+  },
+  "fusion": {
+    "router_logit_weight": 0.05,
+    "rescue_gate": 0.98,
+    "veto_gate": 0.01,
+    "decision_threshold": 0.5
+  },
+  "anchor": {
+    "n_estimators": 350,
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "max_depth": 7,
+    "min_child_samples": 10
+  },
+  "attack_scope": "Feature-space nearest-donor reverse mimicry; no claim of executable problem-space malware.",
+  "shift_scope": "Unsupervised cluster-held-out distribution shift; not a temporal drift evaluation.",
+  "extended_comparisons": {
+    "models": [
+      "ExtraTrees",
+      "HistGB",
+      "SVM-RBF",
+      "kNN",
+      "XGBoost",
+      "LightGBM+Donor",
+      "ExtraTrees+Donor",
+      "XGBoost+Donor"
+    ],
+    "clean_model_count": 14,
+    "attack_model_count": 12,
+    "metrics": [
+      "TPR_at_1FPR",
+      "PartialAUC_1FPR",
+      "ECE10"
+    ],
+    "protocol": "Post-confirmatory matched controls on the same five frozen splits; no R3PDF retuning.",
+    "timing_repeats_added_models": 5
+  },
+  "presentation": {
+    "numerical_table_count": 4,
+    "table_files": ["tab_main", "tab_attack", "tab_ablation", "tab_shift"],
+    "layout": "Multipanel consolidation of existing verified results; no experimental outcomes changed.",
+    "internal_review_rounds": 8
+  }
+}

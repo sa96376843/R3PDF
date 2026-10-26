@@ -1,0 +1,16 @@
+Comparison,Seed,Scope,R3PDFOnlyCorrect,LightGBMOnlyCorrect,Discordant,McNemarP,HolmP
+Clean F1,223,Overall correctness,2,0,2,0.5,1.0
+Clean F1,239,Overall correctness,1,1,2,1.0,1.0
+Clean F1,269,Overall correctness,2,0,2,0.5,1.0
+Clean F1,293,Overall correctness,3,1,4,0.625,1.0
+Clean F1,317,Overall correctness,3,0,3,0.25,1.0
+FPR,223,Benign errors,1,0,1,1.0,1.0
+FPR,239,Benign errors,0,0,0,1.0,1.0
+FPR,269,Benign errors,0,0,0,1.0,1.0
+FPR,293,Benign errors,0,0,0,1.0,1.0
+FPR,317,Benign errors,2,0,2,0.5,1.0
+Recall@$k{=}12$,223,Malicious recall,16,20,36,0.617719317029696,0.617719317029696
+Recall@$k{=}12$,239,Malicious recall,38,22,60,0.051893895928921435,0.10378779185784287
+Recall@$k{=}12$,269,Malicious recall,94,9,103,5.460510439291198e-19,2.730255219645599e-18
+Recall@$k{=}12$,293,Malicious recall,70,7,77,3.5245694262351566e-14,1.4098277704940626e-13
+Recall@$k{=}12$,317,Malicious recall,29,13,42,0.019520472782460274,0.05856141834738082

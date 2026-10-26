@@ -1,0 +1,21 @@
+{
+  "scope": "all_projects_experimental_figures",
+  "source": "reference.jpg",
+  "provenance": "Hex labels in the user-supplied reference image; not independently verified journal policy",
+  "colors": {
+    "mist_white": "#F7FBF5", "pale_green": "#E1F0E4", "pale_aqua": "#C7E0D1",
+    "sage_green": "#9DC499", "moss_green": "#5E8F6A", "olive": "#A7B688",
+    "light_lavender": "#DCC6EA", "lilac": "#A987C9", "support_gray_green": "#B7C5A7",
+    "text": "#2F4F3A", "secondary_text": "#6B7280"
+  },
+  "roles": {
+    "primary": ["#9DC499", "#5E8F6A"],
+    "secondary": ["#C7E0D1", "#DCC6EA"],
+    "accent": ["#A987C9"],
+    "context": ["#A7B688", "#B7C5A7"]
+  },
+  "sequential_green": ["#F7FBF5", "#C7E0D1", "#9DC499", "#5E8F6A"],
+  "sequential_purple": ["#F7FBF5", "#DCC6EA", "#A987C9"],
+  "diverging_only_with_meaningful_center": ["#5E8F6A", "#F7FBF5", "#A987C9"],
+  "category_mapping": "Define per figure/project and retain across panels; supplement with line styles and markers."
+}
