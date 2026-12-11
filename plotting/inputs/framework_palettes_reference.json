@@ -1,8 +1,0 @@
-{
-  "scope": "all_projects",
-  "source": "reference.jpg",
-  "upper": ["#0098B6", "#F8D05B", "#F08072", "#F8B6B9", "#98A880", "#D090C5"],
-  "lower": ["#39B8E0", "#F0AF90", "#F8E8B3", "#9FD0A0", "#E8D0C0", "#C8E7E0"],
-  "globally_fixed_choice": null,
-  "selection_rule": "Choose the coherent palette appropriate to the current figure; preserve scientific colour semantics and explicit user or venue requirements."
-}
